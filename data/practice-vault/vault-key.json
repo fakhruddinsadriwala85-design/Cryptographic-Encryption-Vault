@@ -1,0 +1,18 @@
+{
+  "format": "folder-vault",
+  "version": 1,
+  "vault_id": "8468461acbac55e2222d2939821412e5",
+  "created": "2026-11-18T03:30:00Z",
+  "kdf": {
+    "name": "scrypt",
+    "n": 131072,
+    "r": 8,
+    "p": 1,
+    "salt": "1d25dd990495199fe9a67a8ee26bad6b"
+  },
+  "wrap": {
+    "cipher": "AES-256-GCM",
+    "nonce": "75288bc88fde9392165f3d8c",
+    "key": "44b1732f7965666f5d118548b619d12da73ad87504507a0f324f83ef50aecfb978f2d1c51fe6097dcd67e6f5ff0365fe"
+  }
+}

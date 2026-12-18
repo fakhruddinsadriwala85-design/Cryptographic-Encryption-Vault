@@ -1,0 +1,28 @@
+# The virtual environment: pip install -r requirements.txt brings it back
+.venv/
+venv/
+
+# Python's cache
+__pycache__/
+*.pyc
+
+# Vaults, restored folders and key backups made while testing
+my-vault/
+typed-vault/
+restored/
+practice-out/
+broken-out/
+backups/
+
+# Left by a save that stopped halfway
+*.part
+
+# Secrets: never put these on GitHub
+.env
+
+# Editor and system files
+.DS_Store
+Thumbs.db
+.vscode/
+
+

@@ -1,0 +1,4 @@
+2026-11-18T03:30:00Z  lock      12 files, 66.7 KB; 0 skipped
+2026-12-18T15:16:53Z  restore   9 of 12 files, 65.1 KB; 3 damaged; 0 unsafe paths
+2026-12-18T15:18:19Z  restore   9 of 12 files, 65.1 KB; 3 damaged; 0 unsafe paths
+2026-12-18T15:28:52Z  restore   9 of 12 files, 65.1 KB; 3 damaged; 0 unsafe paths
